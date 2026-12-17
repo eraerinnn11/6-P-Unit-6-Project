@@ -11,9 +11,20 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
 
+  //Inner flower
   
+  ellipse(211,157,90,90);
+  ellipse(202,150,20,20);
+  ellipse(208,154,20,20);
+  ellipse(216,160,20,20);
+
+//Outer Flower
+
+ellipse(93,219,30,30);
+ellipse(109,237,30,30);
+ellipse(100,106,30,30);
+ellipse(107,88,30,30);
 
 }
 
