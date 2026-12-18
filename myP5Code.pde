@@ -12,19 +12,35 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
 
+//background
+rect(25,28,348,340)
+rect(48,50,303,295)
+
   //Inner flower
   
   ellipse(211,157,90,90);
-  ellipse(202,150,20,20);
-  ellipse(208,154,20,20);
-  ellipse(216,160,20,20);
+  rotate(-.75)
+  ellipse(45,256,20,35);
+  rotate(.75)
 
-//Outer Flower
+//Outer Flower 1
 
-ellipse(93,219,30,30);
-ellipse(109,237,30,30);
-ellipse(100,106,30,30);
-ellipse(107,88,30,30);
+ellipse(93,219,40,40);
+ellipse(105,242,40,40);
+ellipse(100,110,40,40);
+ellipse(105,85,40,40);
+rotate(-.25)
+ellipse(175,150,50,40)
+rotate(.25);
+ellipse(180,301,40,40);
+ellipse(203,294,30,40);
+ellipse(285,112,40,40);
+ellipse(295,132,35,35);
+ellipse(280,262,40,40)
+ellipse(278,238,48,48)
+
+//Outer Flower 2
+
 
 }
 
