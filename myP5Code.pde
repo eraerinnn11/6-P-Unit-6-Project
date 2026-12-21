@@ -36,12 +36,16 @@ ellipse(180,301,40,40);
 ellipse(203,294,30,40);
 ellipse(285,112,40,40);
 ellipse(295,132,35,35);
-ellipse(280,262,40,40)
-ellipse(278,238,48,48)
+ellipse(280,262,40,40);
+ellipse(278,238,48,48);
 
 //Outer Flower 2
-
-
+rotate(-.40);
+ellipse(45,231,110,45);
+rotate(.40);
+rotate(-.60);
+ellipse(10,265,120,45);
+rotate(.60);
 }
 
 //🟡Extra FUN Features Ms. Hall Added
