@@ -29,28 +29,41 @@ rect(48,50,303,295)
 
 //Outer Flower 1
 noStroke();
-fill(191,42,42);
+fill(176,38,38);
 ellipse(97,219,40,45);
 ellipse(112,242,42,38);
 ellipse(100,110,40,40);
 ellipse(105,85,40,40);
-rotate(-.25)
-ellipse(175,150,50,40)
-rotate(.25);
-ellipse(180,301,40,40);
-ellipse(203,294,30,40);
-ellipse(285,112,40,40);
-ellipse(295,132,35,35);
-ellipse(280,262,40,40);
-ellipse(278,238,48,48);
-
-//Outer Flower 2
 rotate(-.40);
-ellipse(45,231,110,45);
-rotate(.40);
-rotate(-.65);
+ellipse(45,231,110,50);
+rotate(-.25);
 ellipse(-14,265,120,45);
 rotate(.65);
+rotate(.50);
+ellipse(180,55,115,40);
+rotate(-.50);
+rotate(.75);
+ellipse(175,-15,118,39);
+rotate(-.75);
+
+//outer flower 2
+rotate(-.25)
+ellipse(175,150,70,50);
+rotate(.25);
+ellipse(179,117,20,40)
+ellipse(180,301,40,40);
+ellipse(203,294,30,40);
+
+//outer flower 3
+ellipse(283,115,40,45);
+rotate(-.35)
+ellipse(212,200,78,40)
+rotate(.35)
+ellipse(295,132,35,35);
+
+//Outer Flower 3
+ellipse(280,262,40,40);
+ellipse(278,238,48,48);
 }
 
 //🟡Extra FUN Features Ms. Hall Added
